@@ -107,7 +107,6 @@ Everything profiled for Refinitiv Eikon is published on APIs.io rather than in t
 - [App Studio Web SDK](https://apis.io/apis/refinitiv-eikon/app-studio-web-sdk/) — Web SDK for building custom applications using HTML5 and JavaScript within the Eikon App Studio environment. Provides access to Eikon JavaScript libraries,…
 - [Eikon COM APIs for Microsoft Office](https://apis.io/apis/refinitiv-eikon/eikon-com-apis-for-microsoft-office/) — COM APIs for integrating Refinitiv Eikon data into Microsoft Office applications. Provides access to real-time market data, news, fundamental data, and…
 - [Eikon .NET APIs](https://apis.io/apis/refinitiv-eikon/eikon-net-apis/) — .NET APIs for building custom standalone applications that access Refinitiv Eikon data including real-time market data, news, fundamentals, and time series.…
-- [Refinitiv Eikon Authentication API](https://apis.io/apis/refinitiv-eikon/refinitiv-eikon-authentication-api/) — OAuth 2.0 token management for API access
 - [Refinitiv Eikon ESG API](https://apis.io/apis/refinitiv-eikon/refinitiv-eikon-esg-api/) — Environmental, Social, and Governance data and scores
 - [Refinitiv Eikon Extractions API](https://apis.io/apis/refinitiv-eikon/refinitiv-eikon-extractions-api/) — On-demand and managed data extractions
 - [Refinitiv Eikon Files API](https://apis.io/apis/refinitiv-eikon/refinitiv-eikon-files-api/) — Extracted file management and download
@@ -118,9 +117,10 @@ Everything profiled for Refinitiv Eikon is published on APIs.io rather than in t
 - [Refinitiv Eikon On-Demand Extractions API](https://apis.io/apis/refinitiv-eikon/refinitiv-eikon-on-demand-extractions-api/) — Immediate tick data extraction requests
 - [Refinitiv Eikon Report Templates API](https://apis.io/apis/refinitiv-eikon/refinitiv-eikon-report-templates-api/) — Configuration of extraction report templates
 - [Refinitiv Eikon Schedules API](https://apis.io/apis/refinitiv-eikon/refinitiv-eikon-schedules-api/) — Scheduled extraction management
-- [Refinitiv Eikon Search API](https://apis.io/apis/refinitiv-eikon/refinitiv-eikon-search-api/) — Search across organizations, instruments, quotes, and indicators
 - [Refinitiv Eikon Streaming Pricing API](https://apis.io/apis/refinitiv-eikon/refinitiv-eikon-streaming-pricing-api/) — Snapshot and streaming price data for financial instruments
 - [Refinitiv Eikon Symbology API](https://apis.io/apis/refinitiv-eikon/refinitiv-eikon-symbology-api/) — Instrument identifier concordance and navigation
+- [Refinitiv Eikon Authentication API](https://apis.io/apis/refinitiv-eikon/refinitiv-eikon-authentication-api/) — OAuth 2.0 token management for API access
+- [Refinitiv Eikon Search API](https://apis.io/apis/refinitiv-eikon/refinitiv-eikon-search-api/) — Search across organizations, instruments, quotes, and indicators
 
 ### Published properties
 
@@ -155,36 +155,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Refinitiv Eikon Agentic Access](https://apis.io/agentic-access/refinitiv-eikon/refinitiv-eikon-agentic-access/)
 
-#### JSON Schema (27)
+#### JSON Schema (48)
 
 The data models the API reads and writes.
 
 - [Error](https://apis.io/schemas/refinitiv-eikon/refinitiv-eikon-error/)
 - [Refinitiv Eikon ESG Score](https://apis.io/schemas/refinitiv-eikon/refinitiv-eikon-esg/)
+- [EsgMeasuresResponse](https://apis.io/schemas/refinitiv-eikon/refinitiv-eikon-esg-measures-response/)
+- [EsgScoresResponse](https://apis.io/schemas/refinitiv-eikon/refinitiv-eikon-esg-scores-response/)
 - [EsgMeasuresResponse](https://apis.io/schemas/refinitiv-eikon/refinitiv-eikon-esgmeasuresresponse/)
 - [EsgScoresResponse](https://apis.io/schemas/refinitiv-eikon/refinitiv-eikon-esgscoresresponse/)
+- [ExtractedFile](https://apis.io/schemas/refinitiv-eikon/refinitiv-eikon-extracted-file/)
 - [ExtractedFile](https://apis.io/schemas/refinitiv-eikon/refinitiv-eikon-extractedfile/)
+- [ExtractionJob](https://apis.io/schemas/refinitiv-eikon/refinitiv-eikon-extraction-job/)
+- [ExtractionRequest](https://apis.io/schemas/refinitiv-eikon/refinitiv-eikon-extraction-request/)
+- [ExtractionResponse](https://apis.io/schemas/refinitiv-eikon/refinitiv-eikon-extraction-response/)
+- [ExtractionWithNotesResponse](https://apis.io/schemas/refinitiv-eikon/refinitiv-eikon-extraction-with-notes-response/)
 - [ExtractionJob](https://apis.io/schemas/refinitiv-eikon/refinitiv-eikon-extractionjob/)
 - [ExtractionRequest](https://apis.io/schemas/refinitiv-eikon/refinitiv-eikon-extractionrequest/)
 - [ExtractionResponse](https://apis.io/schemas/refinitiv-eikon/refinitiv-eikon-extractionresponse/)
 - [ExtractionWithNotesResponse](https://apis.io/schemas/refinitiv-eikon/refinitiv-eikon-extractionwithnotesresponse/)
+- [HistoricalPricingResponse](https://apis.io/schemas/refinitiv-eikon/refinitiv-eikon-historical-pricing-response/)
 - [HistoricalPricingResponse](https://apis.io/schemas/refinitiv-eikon/refinitiv-eikon-historicalpricingresponse/)
 - [Refinitiv Eikon Financial Instrument](https://apis.io/schemas/refinitiv-eikon/refinitiv-eikon-instrument/)
+- [InstrumentList](https://apis.io/schemas/refinitiv-eikon/refinitiv-eikon-instrument-list/)
+- [InstrumentSearchResult](https://apis.io/schemas/refinitiv-eikon/refinitiv-eikon-instrument-search-result/)
 - [InstrumentList](https://apis.io/schemas/refinitiv-eikon/refinitiv-eikon-instrumentlist/)
 - [InstrumentSearchResult](https://apis.io/schemas/refinitiv-eikon/refinitiv-eikon-instrumentsearchresult/)
-- [NewsHeadline](https://apis.io/schemas/refinitiv-eikon/refinitiv-eikon-newsheadline/)
-- [NewsHeadlinesResponse](https://apis.io/schemas/refinitiv-eikon/refinitiv-eikon-newsheadlinesresponse/)
-- [NewsStory](https://apis.io/schemas/refinitiv-eikon/refinitiv-eikon-newsstory/)
-- [PricingDataPoint](https://apis.io/schemas/refinitiv-eikon/refinitiv-eikon-pricingdatapoint/)
-- [PricingSnapshotResponse](https://apis.io/schemas/refinitiv-eikon/refinitiv-eikon-pricingsnapshotresponse/)
-- [ReportTemplate](https://apis.io/schemas/refinitiv-eikon/refinitiv-eikon-reporttemplate/)
-- [Schedule](https://apis.io/schemas/refinitiv-eikon/refinitiv-eikon-schedule/)
-- [SearchRequest](https://apis.io/schemas/refinitiv-eikon/refinitiv-eikon-searchrequest/)
-- [SearchResponse](https://apis.io/schemas/refinitiv-eikon/refinitiv-eikon-searchresponse/)
-- [SymbologyLookupRequest](https://apis.io/schemas/refinitiv-eikon/refinitiv-eikon-symbologylookuprequest/)
-- [SymbologyLookupResponse](https://apis.io/schemas/refinitiv-eikon/refinitiv-eikon-symbologylookupresponse/)
-- [TickHistoryExtractionRequest](https://apis.io/schemas/refinitiv-eikon/refinitiv-eikon-tickhistoryextractionrequest/)
-- …and 2 more published on APIs.io
+- [NewsHeadlinesResponse](https://apis.io/schemas/refinitiv-eikon/refinitiv-eikon-news-headlines-response/)
+- [NewsStory](https://apis.io/schemas/refinitiv-eikon/refinitiv-eikon-news-story/)
+- …and 23 more published on APIs.io
 
 #### JSON Structure (2)
 
@@ -243,6 +243,25 @@ Postman and Open Collection request collections.
 - [Refinitiv Eikon Refinitiv Data Platform APIs Authentication News API](https://apis.io/collections/refinitiv-eikon/postman-refinitiv-eikon-news-api/)
 - …and 6 more published on APIs.io
 
+#### Overlays (14)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Refinitiv Eikon Authentication Api Phrasing Overlay](https://apis.io/overlays/refinitiv-eikon/refinitiv-eikon-authentication-api-phrasing-overlay/)
+- [Refinitiv Eikon Esg Api Phrasing Overlay](https://apis.io/overlays/refinitiv-eikon/refinitiv-eikon-esg-api-phrasing-overlay/)
+- [Refinitiv Eikon Extractions Api Phrasing Overlay](https://apis.io/overlays/refinitiv-eikon/refinitiv-eikon-extractions-api-phrasing-overlay/)
+- [Refinitiv Eikon Files Api Phrasing Overlay](https://apis.io/overlays/refinitiv-eikon/refinitiv-eikon-files-api-phrasing-overlay/)
+- [Refinitiv Eikon Historical Pricing Api Phrasing Overlay](https://apis.io/overlays/refinitiv-eikon/refinitiv-eikon-historical-pricing-api-phrasing-overlay/)
+- [Refinitiv Eikon Instrument Lists Api Phrasing Overlay](https://apis.io/overlays/refinitiv-eikon/refinitiv-eikon-instrument-lists-api-phrasing-overlay/)
+- [Refinitiv Eikon Jobs Api Phrasing Overlay](https://apis.io/overlays/refinitiv-eikon/refinitiv-eikon-jobs-api-phrasing-overlay/)
+- [Refinitiv Eikon News Api Phrasing Overlay](https://apis.io/overlays/refinitiv-eikon/refinitiv-eikon-news-api-phrasing-overlay/)
+- [Refinitiv Eikon On Demand Extractions Api Phrasing Overlay](https://apis.io/overlays/refinitiv-eikon/refinitiv-eikon-on-demand-extractions-api-phrasing-overlay/)
+- [Refinitiv Eikon Report Templates Api Phrasing Overlay](https://apis.io/overlays/refinitiv-eikon/refinitiv-eikon-report-templates-api-phrasing-overlay/)
+- [Refinitiv Eikon Schedules Api Phrasing Overlay](https://apis.io/overlays/refinitiv-eikon/refinitiv-eikon-schedules-api-phrasing-overlay/)
+- [Refinitiv Eikon Search Api Phrasing Overlay](https://apis.io/overlays/refinitiv-eikon/refinitiv-eikon-search-api-phrasing-overlay/)
+- [Refinitiv Eikon Streaming Pricing Api Phrasing Overlay](https://apis.io/overlays/refinitiv-eikon/refinitiv-eikon-streaming-pricing-api-phrasing-overlay/)
+- [Refinitiv Eikon Symbology Api Phrasing Overlay](https://apis.io/overlays/refinitiv-eikon/refinitiv-eikon-symbology-api-phrasing-overlay/)
+
 #### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
@@ -293,18 +312,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 48.3** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 53.7** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 71.4 |
-| Contract quality | 66.5 |
+| Contract quality | 68.2 |
 | Contract governance | 27.3 |
-| Operational transparency | 39.5 |
+| Operational transparency | 42.9 |
 | Developer ergonomics | 58.3 |
-| Access clarity | 22.4 |
+| Access clarity | 46.8 |
 
-**Agent readiness 26.0** — agent-aware
+**Agent readiness 25.5** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -317,7 +336,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -329,8 +348,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 25.0** — Securities & Market Data
+**Regulatory alignment 23.1** — Securities & Market Data
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/refinitiv-eikon/](https://apis.io/providers/refinitiv-eikon/).
 
